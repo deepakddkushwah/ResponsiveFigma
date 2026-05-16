@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScryAi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <script src="http://code.jquery.com/jquery-1.9.1.js"></script>
+
+</head>
+
+<body>
+    <!-- Header section Starts here-->
+    <div class="container">
+
+        <div class="header">
+            <div class="navigation">
+                <ul>
+                    <li class="hideonmobile"><a href="#">New Arrivals</a></li>
+                    <li id="dropdown" class="hideonmobile"><a href="#" class="right_angle">Styles</a>
+                        <ul>
+
+                            <li><a href="#">Animal</a></li>
+                            <li><a href="#">Clear</a></li>
+                            <li><a href="#">Floral</a></li>
+                            <li><a href="#">Glitter</a></li>
+                            <li><a href="#">Wallets</a></li>
+                            <li><a href="#">Marble</a></li>
+                            <li><a href="#">Rainbow</a></li>
+                            <li><a href="#">Bracelet</a></li>
+                            <li><a href="#">Nature</a></li>
+                            <li><a href="#">Crossbody</a></li>
+                            <li><a href="#">Emotion</a></li>
+                            <li><a href="#">Mirror</a></li>
+                            <li><a href="#">Cartoon</a></li>
+                        </ul>
+
+                    </li>
+                    <li id="megamenu" class="hideonmobile"><a href="#" class="right_angle">Shop By Device</a>
+                        <ul>
+                            <li><a href="#">Apple</a>
+                                <ul>
+                                    <li><a href="#">iPhone 16 Pro Max</a></li>
+                                    <li><a href="#">iPhone 16 Pro</a></li>
+                                    <li><a href="#">iPhone 16 Plus</a></li>
+                                    <li><a href="#">iPhone 16</a></li>
+                                    <li><a href="#">iPhone 15 Plus</a></li>
+                                    <li><a href="#">iPhone 15</a></li>
+                                    <li><a href="#">iPhone 14 Pro Max</a></li>
+                                    <li><a href="#">iPhone 12 Pro Max</a></li>
+                                    <li><a href="#">iPhone 12 Pro</a></li>
+                                    <li><a href="#">iPhone 12</a></li>
+                                    <li><a href="#">iPhone 12 Mini</a></li>
+                                    <li><a href="#">iPhone 11 Pro Max</a></li>
+                                    <li><a href="#">iPhone 11 Pro</a></li>
+                                    <li><a href="#">iPhone 11</a></li>
+                                    <li><a href="#">iPhone XS Max</a></li>
+                                    <li><a href="#">iPhone XR</a></li>
+                                    <li><a href="#">iPhone XS</a></li>
+                                    <li><a href="#">iPhone X</a></li>
+                                </ul>
+                            </li>
+
+                            <li>
+
+                                <a href="#">Samsung</a>
+                                <ul>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+                                    <li><a href="#">Galaxy S25</a></li>
+                                    <li><a href="#">Galaxy Z fold6</a></li>
+                                    <li><a href="#">Galaxy Z Flip6</a></li>
+                                    <li><a href="#">Galaxy S24 Plus</a></li>
+                                    <li><a href="#">Galaxy S24 FE</a></li>
+                                    <li><a href="#">Galaxy S24</a></li>
+                                    <li><a href="#">Galaxy Z Fold5</a></li>
+                                    <li><a href="#">Galaxy S23 FE</a></li>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+                                    <li><a href="#">Galaxy S25</a></li>
+                                    <li><a href="#">Galaxy Z fold6</a></li>
+                                    <li><a href="#">Galaxy Z Flip6</a></li>
+                                    <li><a href="#">Galaxy S24 Plus</a></li>
+                                    <li><a href="#">Galaxy S24 FE</a></li>
+                                    <li><a href="#">Galaxy S24</a></li>
+                                    <li><a href="#">Galaxy Z Fold5</a></li>
+                                    <li><a href="#">Galaxy S23 FE</a></li>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+                                    <li><a href="#">Galaxy S25 Ultra</a></li>
+
+                                </ul>
+                            </li>
+
+                            <li>
+                                <a href="#">OnePlus</a>
+                                <ul>
+                                    <li><a href="#">OnePlus 11R</a></li>
+                                    <li><a href="#">OnePlus 11</a></li>
+                                    <li><a href="#">OnePlus 1OT</a></li>
+                                    <li><a href="#">OnePlus 1OR</a></li>
+                                    <li><a href="#">OnePlus 10 pro</a></li>
+                                    <li><a href="#">OnePlus 9RT</a></li>
+                                    <li><a href="#">OnePlus 11R</a></li>
+                                    <li><a href="#">OnePlus 11</a></li>
+                                    <li><a href="#">OnePlus 1OT</a></li>
+                                    <li><a href="#">OnePlus 1OR</a></li>
+                                    <li><a href="#">OnePlus 10 pro</a></li>
+                                    <li><a href="#">OnePlus 9RT</a></li>
+                                    <li><a href="#">OnePlus 11R</a></li>
+                                    <li><a href="#">OnePlus 11</a></li>
+                                    <li><a href="#">OnePlus 1OT</a></li>
+                                    <li><a href="#">OnePlus 1OR</a></li>
+                                    <li><a href="#">OnePlus 10 pro</a></li>
+                                    <li><a href="#">OnePlus 9RT</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+
+
+                    </li>
+                    <li id="Accessories" class="hideonmobile"><a href="#" class="right_angle">Accessories</a>
+                        <ul>
+                            <li>
+                                <a href="#">Apple Watch Straps</a>
+                                <ul>
+                                    <li><a href="#">38/40/41 MM</a></li>
+                                    <li><a href="#">42/44/45/49 MM</a></li>
+                                </ul>
+                            </li>
+
+
+                            <li>
+                                <a href="#">Galaxy Watch straps</a>
+                                <ul>
+                                    <li><a href="#">Galaxy Watch 6</a></li>
+                                    <li><a href="#">Galaxy Watch 5</a></li>
+                                </ul>
+                            </li>
+
+                            <li>
+                                <a href="#">Airpod Cases</a>
+                                <ul>
+                                    <li><a href="#">AirPods4</a></li>
+                                    <li><a href="#">AirPods Pro2</a></li>
+                                    <li><a href="#">AirPods Pro</a></li>
+                                    <li><a href="#">AirPods 3</a></li>
+                                    <li><a href="#">AirPods 1/2</a></li>
+                                </ul>
+                            </li>
+
+                            <li>
+                                <a href="#">Galaxy Buds Cases</a>
+                                <ul>
+                                    <li><a href="#">Galaxy Buds2 Pro</a></li>
+                                    <li><a href="#">Galaxy Buds Pro</a></li>
+                                    <li><a href="#">Galaxy Buds2</a></li>
+
+                                </ul>
+                            </li>
+                            <li>
+
+                                <a href="#">Phoenix Fripper</a>
+                                <ul class="bold">
+                                    <li><a href="#">Keyrings</a></li>
+                                    <li><a href="#">Power Bank</a></li>
+                                    <li><a href="#">Adapter kit</a></li>
+                                    <li><a href="#">Phone Wallets</a></li>
+                                    <li><a href="#">Phone Charms</a></li>
+                                    <li><a href="#">Wireless Chargers</a></li>
+                                    <li><a href="#">Adapter & Cables</a></li>
+                                    <li><a href="#">Lamps</a></li>
+                                </ul>
+
+                            </li>
+
+                        </ul>
+
+
+
+
+                    </li>
+                    <li id="dropdown" class="hideonmobile"><a href="#" class="right_angle">Lifestyles</a>
+                        <ul>
+                            <li><a href="#">Cups & Mugs</a></li>
+                            <li><a href="#">Women Belts</a></li>
+                            <li><a href="#">Sling Bags</a></li>
+                            <li><a href="#">MacBook Accessories</a></li>
+                            <li><a href="#">Tumblers</a></li>
+                        </ul>
+
+
+                    </li>
+                    <li id="dropdown" class="hideonmobile" ><a href="#" class="right_angle">Sun Glasses</a>
+                        <ul>
+                            <li><a href="#">Rimless</a></li>
+                            <li><a href="#">Semi Rimless</a></li>
+                            <li><a href="#">Oversized</a></li>
+                            <li><a href="#">Round</a></li>
+                            <li><a href="#">Retro</a></li>
+                            <li><a href="#">Cat Eyes</a></li>
+                            <li><a href="#">Funcy</a></li>
+                        </ul>
+
+
+                    </li>
+                    <li class="hideonmobile"><a href="#">Join Our community</a></li>
+                    <li class="hideonmobile"><a href="#">Review</a></li>
+                    <li class="hideonmobile"><a href="#">Blogs</a></li>
+                    <li class="menu_btn"  onclick=showsidebar()><a href="#"><i class="fa-solid fa-bars"></i></a></li>
+
+                    <li>
+                        
+        <ul class="sidebar">
+            <li onclick=hidesidebar()> <a href="#"><i class="fa-solid fa-xmark"></i></a></li>
+            <li> <a href="#">About</a></li>
+            <li> <a href="#">Content</a></li>
+            <li> <a href="#">Contact</a></li>
+            <li> <a href="#">Blog</a></li>
+            <li> <a href="#">Coding</a></li>
+            <li> <a href="#">Head</a></li>
+            
+
+        </ul>
+                    </li>
+                    
+                    </ul>
+                    
+            </div>
+
+        </div>
+    </div>
+    <!-- Header section Ends here -->
+
+    <!-- Home section Starts here -->
+    <div class="container">
+
+        <div class="home_img">
+            <img src="images/home image.jpg" alt="">
+        </div>
+
+        <div class="home_content">
+
+            <h1>AI That Delivers</h1>
+            <h1>Superior Decision Support That</h1>
+            <a href="#" class="right_arrow_home">Get in touch <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </div>
+
+
+    <!-- Home section ends here -->
+
+    <!-- Why scry section starts here -->
+
+    <div class="why_scry_heading">
+        <h1>Why Scry AI?</h1>
+        <h6>{AI + Subject matter expertise = Us}</h6>
+    </div>
+
+    <div class="container">
+        <div class="why_scry_section">
+            <div class="why_scry_section_img">
+                <img src="images/why_img.png" alt="">
+            </div>
+            <div class="why_scry_section_ul">
+
+
+                <ul>
+                    <li>
+                        <h4> <span>1</span>We understood AI even before it became a buzzword</h4>
+                        <p>Since 2014, Scry AI has been delivering AI-based high-value impact for
+                            enterprises. Our products are built on 40+ years of expertise, leadership
+                            and pioneering spirit.</p>
+                    </li>
+                    <li>
+                        <h4> <span>2</span>We understood AI even before it became a buzzword</h4>
+                        <p>Since 2014, Scry AI has been delivering AI-based high-value impact for
+                            enterprises. Our products are built on 40+ years of expertise, leadership
+                            and pioneering spirit.</p>
+                    </li>
+                    <li>
+                        <h4> <span>3</span>We understood AI even before it became a buzzword</h4>
+                        <p>Since 2014, Scry AI has been delivering AI-based high-value impact for
+                            enterprises. Our products are built on 40+ years of expertise, leadership
+                            and pioneering spirit.</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cognitive brics section  starts here -->
+    <div class="cognitive_brics_heading">
+        <h1>CognitiveBricks®</h1>
+    </div>
+    <div class="container">
+        <div class="cognitive_section">
+            <h3>Proprietary AI Based Congnitive Platform</h3>
+            <p>CognitiveBricks® is a proprietary library of AI algorithms, which works on the concept of building blocks
+                or
+                bricks, optimized for</p>
+            <p>computing, power and memory usage that works with higher accuracy as compared to open source algorithms.
+                Our
+                AI-based </p>
+            <p>cognitive platform is 100% customizable.</p>
+
+
+        </div>
+    </div>
+
+    <div class="container">
+
+
+        <ul class="image_cognitive">
+            <li>
+                <img src="images/cognitive_img.jpg" alt="" />
+            </li>
+
+            <li>
+                <img src="images/cognitive_img.jpg" alt="" />
+            </li>
+
+            <li>
+                <img src="images/cognitive_img.jpg" alt="" />
+            </li>
+
+            <li>
+                <img src="images/cognitive_img.jpg" alt="" />
+            </li>
+        </ul>
+    </div>
+    <!-- Cognitive brics section  end here -->
+
+
+    <!-- Product Section start here -->
+
+    <div class="product_section_header">
+        <h1>Products</h1>
+    </div>
+    <div class="container">
+        <div class="product_section">
+            <img src="images/image (1).jpg" alt="main_img" class="main_img">
+
+            <ul>
+                <li> <img src="images/FillOutline 1.jpg" alt="list_img">
+                    <h2>Collatio®</h2>
+                    <p>Predictive Anomaly Detection in IoT Networks and Supply Chain</p>
+                    <a href="#" class="product_btn"> <b>Get Demo</b></a> <a href="#" class="product_btn1"><b>Learn
+                            More</b></a>
+                </li>
+
+                <li>
+                    <img src="images/process 1.jpg" alt="list_img">
+                    <h2>Concentio®</h2>
+                    <p>Predictive Analysis and Marketing Risk Assessment across social media and channels.</p>
+                    <a href="#" class="product_btn"> <b>Get Demo</b></a> <a href="#" class="product_btn1"><b>Learn
+                            More</b></a>
+                </li>
+
+                <li><img src="images/FillOutline 1.jpg" alt="list_img">
+                    <h2>Anomalia®</h2>
+                    <p>Predictive Anomaly Detection in IoT Networks and Supply Chain</p>
+                    <a href="#" class="product_btn"> <b>Get Demo</b></a> <a href="#" class="product_btn1"><b>Learn
+                            More</b></a>
+                </li>
+
+                <li><img src="images/process 1.jpg" alt="list_img">
+                    <h2>Vigilo®</h2>
+                    <p>Predictive Analysis and Marketing Risk Assessment across social media and channels.</p>
+                    <a href="#" class="product_btn"> <b>Get Demo</b></a> <a href="#" class="product_btn1"><b>Learn
+                            More</b></a>
+                </li>
+
+
+                <li><img src="images/process 1.jpg" alt="list_img">
+                    <h2>Vigilo®</h2>
+                    <p>Predictive Analysis and Marketing Risk Assessment across social media and channels.</p>
+                    <a href="#" class="product_btn"> <b>Get Demo</b></a> <a href="#" class="product_btn1"><b>Learn More</b></a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Product Section end here -->
+
+
+    <!--industries start here -->
+
+
+    <div class="why_scry_heading">
+        <h1>Industies</h1>
+        <h6>We deliver tailored innovative solutions across industries.</h6>
+    </div>
+
+    <div class="container">
+        <div class="Industries_section">
+            <ul>
+                <li>
+                    <img src="images/industry_img1.jpg" alt="" />
+                    <h3>Finance</h3>
+                    <p>ScryAI helps Finance Industry with AI-based</p>
+                    <p>Financial Solutions to preempt tomorrow's</p>
+                    <p>challenges, gain competitive advantages</p>
+                    <p>and accelerate high value outcomes.</p>
+                    <a href="#" class="Industries_section_btn">Learn More</a>
+                </li>
+                <li>
+                    <img src="images/industry_img2.jpg" alt="" />
+                    <h3>Healthcare</h3>
+                    <p>ScryAI helps Finance Industry with AI-based</p>
+                    <p>Financial Solutions to preempt tomorrow's</p>
+                    <p>challenges, gain competitive advantages</p>
+                    <p>and accelerate high value outcomes.</p>
+                    <a href="#" class="Industries_section_btn">Learn More</a>
+                </li>
+                <li>
+                    <img src="images/industry_img3.jpg" alt="" />
+                    <h3>Smart Cities</h3>
+                    <p>ScryAI helps Finance Industry with AI-based</p>
+                    <p>Financial Solutions to preempt tomorrow's</p>
+                    <p>challenges, gain competitive advantages</p>
+                    <p>and accelerate high value outcomes.</p>
+                    <a href="#" class="Industries_section_btn">Learn More</a>
+                </li>
+                <li>
+                    <img src="images/industry_img1.jpg" alt="" />
+                    <h3>Manufacturing & Industrial</h3>
+                    <p>ScryAI helps Finance Industry with AI-based</p>
+                    <p>Financial Solutions to preempt tomorrow's</p>
+                    <p>challenges, gain competitive advantages</p>
+                    <p>and accelerate high value outcomes.</p>
+                    <a href="#" class="Industries_section_btn">Learn More</a>
+                </li>
+                <li>
+                    <img src="images/industry_img4.jpg" alt="" />
+                    <h3>Smart Cities</h3>
+                    <p>ScryAI helps Finance Industry with AI-based</p>
+                    <p>Financial Solutions to preempt tomorrow's</p>
+                    <p>challenges, gain competitive advantages</p>
+                    <p>and accelerate high value outcomes.</p>
+                    <a href="#" class="Industries_section_btn">Learn More</a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+
+    <div class="why_scry_heading">
+        <h1>Clients</h1>
+        <h6>We are trusted by enterprises globally.</h6>
+    </div>
+
+    <!-- industries Section end here -->
+
+
+    <!-- client Section start here -->
+    <div class="container">
+
+
+        <div class="section_clients_main">
+            <ul>
+                <li><img src="images/client_img1.jpg" alt="" /></li>
+                <li><img src="images/client_img2.jpg" alt="" /></li>
+                <li><img src="images/client_img3.jpg" alt="" /></li>
+                <li><img src="images/client_img4.jpg" alt="" /></li>
+                <li><img src="images/client_img5.jpg" alt="" /></li>
+                <li><img src="images/client_img6.jpg" alt="" /></li>
+                <li><img src="images/client_img7.jpg" alt="" /></li>
+                <li><img src="images/client_img8.jpg" alt="" /></li>
+                <li><img src="images/client_img9.jpg" alt="" /></li>
+                <li><img src="images/client_img10.jpg" alt="" /></li>
+                <li><img src="images/client_img11.jpg" alt="" /></li>
+                <li><img src="images/client_img12.jpg" alt="" /></li>
+                <li><img src="images/client_img13.jpg" alt="" /></li>
+                <li><img src="images/client_img14.jpg" alt="" /></li>
+                <li><img src="images/client_img15.jpg" alt="" /></li>
+                <li><img src="images/client_img16.jpg" alt="" /></li>
+                <li><img src="images/client_img17.jpg" alt="" /></li>
+                <li><img src="images/client_img18.jpg" alt="" /></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- client Section end here -->
+
+    <!-- contact Section start here -->
+    <div class="container">
+
+        <div class="call">
+            <h1>Want to talk about your project?</h1>
+            <h1>Call us (408)740-8017</h1>
+
+            <a href="#" class="call_btn">Get Demo</a>
+            <a href="#" class="call_btn1">Call Us</a>
+        </div>
+
+    </div>
+
+    <!-- contact Section end here -->
+
+
+    <!--footer-->
+    <div class="container">
+
+        <div class="footer_section">
+            <ul class="main_footer">
+                <li class="book">
+                     <a href="#">Book a Demo</a>
+                <ul class="book_sub">
+                    <li><p>Want to know more about our products, or have an expert call you back?</p></li>
+                <li><a href="#" class="link_btn">Connect <i class="fa-solid fa-arrow-right"></i></a></li>
+
+            </ul>
+            </li>
+            
+                <li class="product"> <a href="#">Products</a>
+                    <ul class="product_sub">
+                <li><a href="#">Concentio</a></li>
+                <li><a href="#">Try Collatio®</a></li>
+                <li><a href="#">Anomalia®</a></li>
+                <li><a href="#">Vigilo®</a></li>
+                <li><a href="#">Datatio®</a></li>
+            </ul>
+            </li>
+
+                <li class="company">
+                     <a href="#">Company</a>
+                     <ul class="company_sub">
+                <li><a href="#">About</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Book</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Demo</a></li>
+            </ul>
+            </li>
+
+
+                <li class="follow"> <a href="#">Follow Us</a>
+                    <ul class="follow_sub">
+                <li><a href="#">LinkedIn</a></li>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">Twitter</a></li>
+                <li><a href="#">Youtube</a></li>
+            </ul>
+            </li>
+            </ul>
+        </div>
+
+
+    </div>
+
+    <!--footer-->
+
+
+    <script src="https://kit.fontawesome.com/faefa221a9.js" crossorigin="anonymous"></script>
+
+
+
+    <script>
+
+// $('.main_footer > li > ul').hide()
+//     $('.main_footer > li > a').click(function () {
+//         $('.main_footer > li > ul').slideUp()
+//         $(this).parent().children('ul').slideDown()
+//         return false
+//     })
+
+    $('.main_footer > li.book > a').click(function(){
+        $('.main_footer > li.book > ul.book_sub').slideToggle()
+        return false
+    })
+
+    $('.main_footer > li.product > a').click(function(){
+        $('.main_footer > li.product > ul.product_sub').slideToggle()
+        return false
+    })
+
+    
+    $('.main_footer > li.company > a').click(function(){
+        $('.main_footer > li.company > ul.company_sub').slideToggle()
+        return false
+    })
+    
+    $('.main_footer > li.follow > a').click(function(){
+        $('.main_footer > li.follow > ul.follow_sub').slideToggle()
+        return false
+    })
+
+
+
+    function showsidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+
+        function hidesidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }
+
+
+
+    </script>
+</body>
+
+
+
+</html>
